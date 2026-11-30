@@ -1,0 +1,20 @@
+{
+  "run_name": "loss_bce_full",
+  "loss_name": "bce",
+  "up_mode": "transpose",
+  "skip_mode": "full",
+  "base": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "seed": 42,
+  "full_training": true,
+  "val_iou": 0.7241473733210962,
+  "val_dice": 0.8400063527356426,
+  "val_precision": 0.8529542497230667,
+  "val_recall": 0.8274456774153095,
+  "val_accuracy": 0.9508105468749986,
+  "val_boundary_accuracy": 0.7058202695459493,
+  "val_loss": 0.12783657222986222,
+  "parameters": 7763041,
+  "elapsed_seconds": 456.46675591199994
+}

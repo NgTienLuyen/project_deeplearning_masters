@@ -1,0 +1,21 @@
+{
+  "run_name": "adv_attention_unet_bce_full",
+  "arch": "attention_unet",
+  "loss_name": "bce",
+  "up_mode": "bilinear",
+  "skip_mode": "full",
+  "base": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "seed": 42,
+  "full_training": true,
+  "val_iou": 0.7358393799601682,
+  "val_dice": 0.8478196640256581,
+  "val_precision": 0.8720575055896063,
+  "val_recall": 0.8248927139341272,
+  "val_accuracy": 0.9537869262695298,
+  "val_boundary_accuracy": 0.7091467693718884,
+  "val_loss": 0.12126722574234008,
+  "parameters": 8721213,
+  "elapsed_seconds": 1040.6523487999948
+}

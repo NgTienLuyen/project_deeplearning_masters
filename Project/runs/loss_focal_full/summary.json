@@ -1,0 +1,20 @@
+{
+  "run_name": "loss_focal_full",
+  "loss_name": "focal",
+  "up_mode": "transpose",
+  "skip_mode": "full",
+  "base": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "seed": 42,
+  "full_training": true,
+  "val_iou": 0.6841104614155209,
+  "val_dice": 0.8124294422356543,
+  "val_precision": 0.7540391921783025,
+  "val_recall": 0.8806218240733321,
+  "val_accuracy": 0.9365428161621079,
+  "val_boundary_accuracy": 0.6729365478446823,
+  "val_loss": 0.015616216361522675,
+  "parameters": 7763041,
+  "elapsed_seconds": 456.44964711800003
+}

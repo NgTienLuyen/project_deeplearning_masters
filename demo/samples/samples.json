@@ -1,0 +1,42 @@
+[
+ {
+  "id": "cju43kj2pm34f0850l28ahpni",
+  "fg_ratio": 0.0122,
+  "is_sessile": true
+ },
+ {
+  "id": "cju357rxxdaz30878y2esjpjt",
+  "fg_ratio": 0.0334,
+  "is_sessile": true
+ },
+ {
+  "id": "cju42m60jlpcm08186kqppzqv",
+  "fg_ratio": 0.0796,
+  "is_sessile": false
+ },
+ {
+  "id": "cju30bmab08bi0835mvlr6e0r",
+  "fg_ratio": 0.0978,
+  "is_sessile": false
+ },
+ {
+  "id": "cju85rkbnlo1c08503uxcpax1",
+  "fg_ratio": 0.1711,
+  "is_sessile": false
+ },
+ {
+  "id": "cju5hi52odyf90817prvcwg45",
+  "fg_ratio": 0.2125,
+  "is_sessile": false
+ },
+ {
+  "id": "cju2uokeg5jm20799xwgsyz89",
+  "fg_ratio": 0.3118,
+  "is_sessile": false
+ },
+ {
+  "id": "cju87li0zn3yb0817kbwgjiz8",
+  "fg_ratio": 0.6329,
+  "is_sessile": false
+ }
+]

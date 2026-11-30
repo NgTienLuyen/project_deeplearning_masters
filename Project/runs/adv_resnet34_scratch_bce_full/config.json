@@ -1,0 +1,13 @@
+{
+  "run_name": "adv_resnet34_scratch_bce_full",
+  "arch": "resnet34_unet",
+  "pretrained": false,
+  "loss_name": "bce",
+  "up_mode": "bilinear",
+  "skip_mode": "full",
+  "base": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "seed": 42,
+  "full_training": true
+}

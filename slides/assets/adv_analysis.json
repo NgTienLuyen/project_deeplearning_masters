@@ -1,0 +1,83 @@
+{
+  "size_bins_fg_pct": [
+    1.2,
+    8.0,
+    17.1,
+    63.3
+  ],
+  "n_sessile": 19,
+  "models": {
+    "unet": {
+      "dice_mean": 0.8036,
+      "dice_median": 0.9089,
+      "dice_by_size": {
+        "small": 0.7644,
+        "medium": 0.8607,
+        "large": 0.7862
+      },
+      "dice_sessile": 0.6794,
+      "dice_non_sessile": 0.8327,
+      "missed_dice_lt_0_1": 3,
+      "empty_predictions": 2,
+      "good_dice_ge_0_9": 51,
+      "tta_dice_mean": 0.8189,
+      "first_epoch_val_dice_ge_0_80": 25,
+      "val_dice_epoch5": 0.5756,
+      "last5_std": 0.0024
+    },
+    "resnet_pre": {
+      "dice_mean": 0.8649,
+      "dice_median": 0.9385,
+      "dice_by_size": {
+        "small": 0.8429,
+        "medium": 0.9011,
+        "large": 0.851
+      },
+      "dice_sessile": 0.8866,
+      "dice_non_sessile": 0.8597,
+      "missed_dice_lt_0_1": 1,
+      "empty_predictions": 1,
+      "good_dice_ge_0_9": 67,
+      "tta_dice_mean": 0.8642,
+      "first_epoch_val_dice_ge_0_80": 2,
+      "val_dice_epoch5": 0.8172,
+      "last5_std": 0.0007
+    },
+    "resnet_scratch": {
+      "dice_mean": 0.7982,
+      "dice_median": 0.8873,
+      "dice_by_size": {
+        "small": 0.7216,
+        "medium": 0.8592,
+        "large": 0.8132
+      },
+      "dice_sessile": 0.7423,
+      "dice_non_sessile": 0.8113,
+      "missed_dice_lt_0_1": 6,
+      "empty_predictions": 3,
+      "good_dice_ge_0_9": 48,
+      "tta_dice_mean": 0.7983,
+      "first_epoch_val_dice_ge_0_80": 26,
+      "val_dice_epoch5": 0.4986,
+      "last5_std": 0.0032
+    },
+    "attention": {
+      "dice_mean": 0.8306,
+      "dice_median": 0.9085,
+      "dice_by_size": {
+        "small": 0.7959,
+        "medium": 0.8799,
+        "large": 0.8164
+      },
+      "dice_sessile": 0.7863,
+      "dice_non_sessile": 0.841,
+      "missed_dice_lt_0_1": 2,
+      "empty_predictions": 1,
+      "good_dice_ge_0_9": 54,
+      "tta_dice_mean": 0.8383,
+      "first_epoch_val_dice_ge_0_80": 23,
+      "val_dice_epoch5": 0.4723,
+      "last5_std": 0.0011
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "run_name": "adv_resnet34_scratch_bce_full",
+  "arch": "resnet34_unet",
+  "pretrained": false,
+  "loss_name": "bce",
+  "up_mode": "bilinear",
+  "skip_mode": "full",
+  "base": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "seed": 42,
+  "full_training": true,
+  "val_iou": 0.7265282460130662,
+  "val_dice": 0.8416059774183016,
+  "val_precision": 0.868762568541478,
+  "val_recall": 0.8160956965307581,
+  "val_accuracy": 0.9520616149902329,
+  "val_boundary_accuracy": 0.6687204027164574,
+  "val_loss": 0.12114146128296852,
+  "parameters": 25268065,
+  "elapsed_seconds": 858.0628036999988
+}

@@ -1,0 +1,20 @@
+{
+  "run_name": "skip_half_bilinear_bce_full",
+  "loss_name": "bce",
+  "up_mode": "bilinear",
+  "skip_mode": "half",
+  "base": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "seed": 42,
+  "full_training": true,
+  "val_iou": 0.7169934522286567,
+  "val_dice": 0.8351731933491063,
+  "val_precision": 0.8576733948584271,
+  "val_recall": 0.8138233537003224,
+  "val_accuracy": 0.9498704528808579,
+  "val_boundary_accuracy": 0.6980234402197038,
+  "val_loss": 0.13113771945238115,
+  "parameters": 8632961,
+  "elapsed_seconds": 560.3909242850004
+}

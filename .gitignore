@@ -1,0 +1,12 @@
+# Dữ liệu Kvasir-SEG: không đẩy lên Git (tải từ Google Drive của môn học)
+Project/DeepLearningAndApplications/
+
+# Môi trường, cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/
+
+# File tạm của Office
+~$*

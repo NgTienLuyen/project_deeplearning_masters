@@ -1,0 +1,50 @@
+{
+  "checkerboard_peak_ratio": {
+    "Transposed conv": 5.475,
+    "Bilinear + conv": 0.992,
+    "Max-unpooling": 6.201
+  },
+  "skip_by_size": {
+    "Nhỏ": {
+      "Full": 0.8221,
+      "Half": 0.8066,
+      "None": 0.7863
+    },
+    "Vừa": {
+      "Full": 0.8794,
+      "Half": 0.8699,
+      "None": 0.8602
+    },
+    "Lớn": {
+      "Full": 0.8281,
+      "Half": 0.8454,
+      "None": 0.8377
+    },
+    "TB ảnh": {
+      "Full": 0.843,
+      "Half": 0.8407,
+      "None": 0.8282
+    }
+  },
+  "val_size_bins_fg_pct": [
+    1.25,
+    8.19,
+    17.31,
+    67.33
+  ],
+  "last5_std": {
+    "loss_bce_full": 0.0025,
+    "up_bilinear_bce_full": 0.0024,
+    "up_unpool_bce_full": 0.001,
+    "loss_weighted_bce_full": 0.012,
+    "loss_dice_full": 0.0044,
+    "loss_bce_dice_full": 0.0045,
+    "loss_focal_full": 0.0096,
+    "loss_tversky_full": 0.0094,
+    "adv_resnet34_pretrained_bce_full": 0.0007,
+    "adv_resnet34_scratch_bce_full": 0.0032,
+    "adv_attention_unet_bce_full": 0.0011,
+    "skip_half_bilinear_bce_full": 0.0033,
+    "skip_none_bilinear_bce_full": 0.0015
+  }
+}

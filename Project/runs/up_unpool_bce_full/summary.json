@@ -1,0 +1,20 @@
+{
+  "run_name": "up_unpool_bce_full",
+  "loss_name": "bce",
+  "up_mode": "unpool",
+  "skip_mode": "full",
+  "base": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "seed": 42,
+  "full_training": true,
+  "val_iou": 0.7206434551755778,
+  "val_dice": 0.837644141798153,
+  "val_precision": 0.8576622817801731,
+  "val_recall": 0.818539149514088,
+  "val_accuracy": 0.9504823303222641,
+  "val_boundary_accuracy": 0.7060578766763735,
+  "val_loss": 0.13082748517394066,
+  "parameters": 7240321,
+  "elapsed_seconds": 444.0710650250003
+}

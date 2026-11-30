@@ -1,0 +1,12 @@
+{
+  "run_name": "adv_attention_unet_bce_full",
+  "arch": "attention_unet",
+  "loss_name": "bce",
+  "up_mode": "bilinear",
+  "skip_mode": "full",
+  "base": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "seed": 42,
+  "full_training": true
+}
