@@ -12,7 +12,7 @@ Tự cài U-Net (không dùng thư viện segmentation dựng sẵn) để phân
 
 | Sản phẩm | File |
 |---|---|
-| Báo cáo tiểu luận (PDF và Word) | `BTL_Nhom4_Detai5_TieuLuan.pdf`, `BTL_Nhom4_Detai5_TieuLuan.docx` |
+| Báo cáo bài tập lớn (PDF và Word) | `BTL_Nhom4_Detai5_BaoCao.pdf`, `BTL_Nhom4_Detai5_BaoCao.docx` |
 | Slide bảo vệ (PowerPoint và PDF) | `BTL_Nhom4_Detai5_Slide.pptx`, `BTL_Nhom4_Detai5_Slide.pdf` |
 | Notebook tái lập kết quả chính | `BTL_Nhom4_Detai5_Unet_YKhoa.ipynb` |
 | Notebook phần nâng cao | `BTL_Nhom4_Detai5_NangCao.ipynb` |
@@ -27,7 +27,7 @@ BTL_Nhom4_Detai5_UNet_Polyp/
 ├── README.md, requirements.txt, LICENSE
 ├── BTL_Nhom4_Detai5_Unet_YKhoa.ipynb      ← NOTEBOOK CHÍNH (đã chạy, có output)
 ├── BTL_Nhom4_Detai5_NangCao.ipynb         ← notebook phần nâng cao (đã chạy, có output)
-├── BTL_Nhom4_Detai5_TieuLuan.pdf / .docx  ← báo cáo tiểu luận
+├── BTL_Nhom4_Detai5_BaoCao.pdf / .docx    ← báo cáo bài tập lớn
 ├── BTL_Nhom4_Detai5_Slide.pptx / .pdf     ← slide bảo vệ (19 slide chính + 20 slide phụ lục)
 ├── experiment_log.csv, make_experiment_log.py   ← nhật ký 13 lượt chạy + script sinh lại
 ├── chay_demo.bat                          ← bấm đúp để mở ứng dụng demo
@@ -228,5 +228,5 @@ Cả nhóm dùng chung dữ liệu, split, seed, hàm huấn luyện và độ �
   - Sửa notebook để chạy được ngoài Colab: đường dẫn, `NUM_WORKERS` trên Windows, đọc lại split có sẵn.
   - Viết notebook nâng cao: ResNet-34 U-Net, Attention U-Net, so sánh và TTA.
   - Viết README, `requirements.txt`, script sinh nhật ký thí nghiệm và các script sinh hình, phân tích bổ sung.
-  - Dựng slide, viết ứng dụng demo Streamlit và soạn bản nháp báo cáo tiểu luận.
+  - Dựng slide, viết ứng dụng demo Streamlit và soạn bản nháp báo cáo.
 - Toàn bộ kết quả số trong báo cáo và slide đều lấy từ các file trong `Project/` do notebook sinh ra. Nhóm đã đọc, kiểm tra và chỉnh sửa lại toàn bộ (xem Phụ lục B của báo cáo).
