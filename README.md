@@ -3,14 +3,17 @@
 
 Tự cài U-Net (không dùng thư viện segmentation dựng sẵn) để phân đoạn polyp trên Kvasir-SEG. Các thí nghiệm gồm: so sánh 6 hàm mất mát, 3 cách upsampling và ablation skip connection. Phần nâng cao so sánh thêm encoder ResNet-34 (tiền huấn luyện và khởi tạo ngẫu nhiên) và Attention U-Net.
 
+- **Giảng viên hướng dẫn:** TS. Đặng Tuấn Linh
+- **Nhóm 4:** Nguyễn Tiến Luyện (nhóm trưởng), Lattana Aphixay, Trần Thanh Lâm, Đỗ Tiến Dương. Xem [phân công](#7-phân-công-nhiệm-vụ).
+
 ---
 
 **Sản phẩm nộp:**
 
 | Sản phẩm | File |
 |---|---|
-| Báo cáo PDF | `BTL_Nhom4_Detai5_BaoCao.pdf` |
-| Slide bảo vệ (có kịch bản thuyết trình trong Notes) | `BTL_Nhom4_Detai5_Slide.pptx` |
+| Báo cáo tiểu luận (PDF và Word) | `BTL_Nhom4_Detai5_TieuLuan.pdf`, `BTL_Nhom4_Detai5_TieuLuan.docx` |
+| Slide bảo vệ (PowerPoint và PDF) | `BTL_Nhom4_Detai5_Slide.pptx`, `BTL_Nhom4_Detai5_Slide.pdf` |
 | Notebook tái lập kết quả chính | `BTL_Nhom4_Detai5_Unet_YKhoa.ipynb` |
 | Notebook phần nâng cao | `BTL_Nhom4_Detai5_NangCao.ipynb` |
 | Nhật ký thí nghiệm | `experiment_log.csv` |
@@ -21,20 +24,21 @@ Tự cài U-Net (không dùng thư viện segmentation dựng sẵn) để phân
 
 ```
 BTL_Nhom4_Detai5_UNet_Polyp/
-├── README.md, requirements.txt
+├── README.md, requirements.txt, LICENSE
 ├── BTL_Nhom4_Detai5_Unet_YKhoa.ipynb      ← NOTEBOOK CHÍNH (đã chạy, có output)
 ├── BTL_Nhom4_Detai5_NangCao.ipynb         ← notebook phần nâng cao (đã chạy, có output)
-├── BTL_Nhom4_Detai5_BaoCao.pdf            ← báo cáo
-├── BTL_Nhom4_Detai5_Slide.pptx            ← slide bảo vệ (12 slide chính + phụ lục, có note)
+├── BTL_Nhom4_Detai5_TieuLuan.pdf / .docx  ← báo cáo tiểu luận
+├── BTL_Nhom4_Detai5_Slide.pptx / .pdf     ← slide bảo vệ (19 slide chính + 20 slide phụ lục)
 ├── experiment_log.csv, make_experiment_log.py   ← nhật ký 13 lượt chạy + script sinh lại
 ├── chay_demo.bat                          ← bấm đúp để mở ứng dụng demo
-├── BTL_Hoc_sau_Danh_muc_de_tai.pdf, HUST PPT Template 2021 ( Red 3X4).pptx
 ├── demo/                                  ← ứng dụng Streamlit
 │   ├── app.py, models.py (trích nguyên văn từ notebook)
 │   └── samples/                           ← 8 ảnh test kèm mask để demo
-├── report/                                ← make_figures.py, build_report.py, figures/
-├── slides/                                ← script dựng slide + ghi kịch bản, assets/
-├── archive/                               ← notebook gốc chạy trên Colab (đối chiếu)
+├── report/
+│   ├── make_figures.py                    ← hình kết quả dùng trong báo cáo
+│   ├── make_extra_analysis.py             ← phân tích bổ sung: ngưỡng, phân bố xác suất, Dice theo ảnh
+│   └── figures/                           ← hình và số liệu (stats.json, extra_stats.json)
+├── slides/                                ← script sinh hình và phân tích cho slide, assets/
 └── Project/
     ├── DeepLearningAndApplications/       ← kvasir-seg.zip, kvasir-sessile.zip (không có trên Git)
     ├── splits/                            ← train/val/test.csv (800/100/100), cố định
@@ -46,7 +50,6 @@ BTL_Nhom4_Detai5_UNet_Polyp/
 > **Bản trên GitHub:** checkpoint `*.pt` được lưu bằng **Git LFS** – cần `git lfs install` trước khi clone
 > (hoặc `git lfs pull` sau khi clone). Dữ liệu Kvasir-SEG **không** được đẩy lên Git; khi chạy, notebook tự tải
 > từ Google Drive của môn học (mục 3), hoặc bạn đặt hai file zip vào `Project/DeepLearningAndApplications/`.
-> Bản zip nộp bài đã có sẵn cả dữ liệu.
 
 ## 2. Cài đặt môi trường
 
@@ -156,6 +159,17 @@ Trên Windows có thể bấm đúp `chay_demo.bat`. Trình duyệt mở tại h
 
 `demo/models.py` được trích nguyên văn từ hai notebook, nên kiến trúc khớp đúng checkpoint.
 
+### 4.6. Sinh lại hình và phân tích cho báo cáo, slide
+
+Các script này chỉ dùng checkpoint và file kết quả có sẵn, không train lại (cần dữ liệu Kvasir-SEG ở mục 3):
+
+```powershell
+py report/make_figures.py          # hình kết quả chính -> report/figures/
+py report/make_extra_analysis.py   # ngưỡng quyết định, phân bố xác suất, Dice theo ảnh -> report/figures/
+py slides/make_adv_analysis.py     # số liệu phần nâng cao -> slides/assets/adv_analysis.json
+py slides/make_slide_assets.py     # hình gọn cho slide -> slides/assets/
+```
+
 ## 5. Nhật ký thí nghiệm
 
 `experiment_log.csv` có một dòng cho mỗi run, tổng cộng 13 run. Mỗi dòng gồm:
@@ -196,19 +210,23 @@ Khi chạy lại notebook chính trên máy local, test Dice đạt 0.79547, tr�
 
 ## 7. Phân công nhiệm vụ
 
-> *Nhóm điền.*
+Mỗi thành viên phụ trách khoảng 25% khối lượng và đều trực tiếp lập trình (chi tiết ở Phụ lục A của báo cáo và slide 18).
 
-| Thành viên | MSSV | Nhiệm vụ | Đóng góp (%) |
-|---|---|---|---|
-| | | | |
+| Thành viên | MSHV | Lập trình | Thực nghiệm, báo cáo, slide | Đóng góp |
+|---|---|---|---|---|
+| Nguyễn Tiến Luyện (nhóm trưởng) | 20262090M | U-Net (encoder, bottleneck, decoder), 3 cách upsampling, 3 chế độ skip; kiểm tra kích thước tensor, tích hợp mã nguồn chung | RQ2 (upsampling), RQ3 (skip connection); viết và trình bày kiến trúc U-Net và kết quả hai thí nghiệm | 25% |
+| Lattana Aphixay | 20262696M | Xử lý ảnh–mask, chia tập, Dataset, augmentation, DataLoader; metric, đánh giá mô hình, TTA, đo tốc độ suy luận | Thống kê dữ liệu, đánh giá mô hình chính thức, hình so sánh 10 ảnh, bản đồ lỗi, bảng có/không TTA; viết và trình bày dữ liệu, độ đo, đánh giá | 25% |
+| Trần Thanh Lâm | 20262440M | 6 hàm mất mát, vòng lặp huấn luyện, optimizer/scheduler, checkpoint và log; kiểm tra gradient, overfit trên tập nhỏ | RQ1 (so sánh 6 loss): đường cong học, bảng kết quả, precision–recall, độ ổn định; viết và trình bày hàm mất mát, quy trình huấn luyện | 25% |
+| Đỗ Tiến Dương | 20262449M | ResNet-34 U-Net (ImageNet và khởi tạo ngẫu nhiên), AttentionGate, Attention U-Net, trực quan hóa attention | RQ4 (ba cấu hình nâng cao so với U-Net cơ bản, tác dụng của tiền huấn luyện và attention); viết và trình bày mô hình nâng cao, hạn chế, hướng phát triển | 25% |
+
+Cả nhóm dùng chung dữ liệu, split, seed, hàm huấn luyện và độ đo; nhóm trưởng tích hợp các phần vào mã nguồn chung. Thời lượng thuyết trình chia đều khoảng 1/4 mỗi người. Kiểm tra chéo theo vòng: Luyện → Lâm → Dương → Lattana → Luyện (mỗi người kiểm tra phần của người tiếp theo). Mức 25% là tỷ trọng dự kiến khi phân công.
 
 ## 8. Khai báo sử dụng công cụ AI
-
-> *Nhóm rà soát và bổ sung cho đúng thực tế.*
 
 - **Claude (Anthropic), qua Claude Code** đã hỗ trợ các việc sau:
   - Cài môi trường trên máy local.
   - Sửa notebook để chạy được ngoài Colab: đường dẫn, `NUM_WORKERS` trên Windows, đọc lại split có sẵn.
   - Viết notebook nâng cao: ResNet-34 U-Net, Attention U-Net, so sánh và TTA.
-  - Viết README, `requirements.txt` và script sinh nhật ký thí nghiệm.
-- Toàn bộ kết quả số trong báo cáo đều lấy từ các file trong `Project/` do notebook sinh ra. Nhóm đã kiểm tra lại các kết quả này.
+  - Viết README, `requirements.txt`, script sinh nhật ký thí nghiệm và các script sinh hình, phân tích bổ sung.
+  - Dựng slide, viết ứng dụng demo Streamlit và soạn bản nháp báo cáo tiểu luận.
+- Toàn bộ kết quả số trong báo cáo và slide đều lấy từ các file trong `Project/` do notebook sinh ra. Nhóm đã đọc, kiểm tra và chỉnh sửa lại toàn bộ (xem Phụ lục B của báo cáo).
