@@ -1,4 +1,4 @@
-"""Phân tích bổ sung cho báo cáo tiểu luận (không train lại, chỉ dùng checkpoint có sẵn).
+"""Phân tích bổ sung cho báo cáo bài tập lớn (không train lại, chỉ dùng checkpoint có sẵn).
 
 Chạy:  py report/make_extra_analysis.py
 Sinh vào report/figures/:
