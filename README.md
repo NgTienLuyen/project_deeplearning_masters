@@ -210,7 +210,7 @@ Khi chạy lại notebook chính trên máy local, test Dice đạt 0.79547, tr�
 
 ## 7. Phân công nhiệm vụ
 
-Mỗi thành viên phụ trách khoảng 25% khối lượng và đều trực tiếp lập trình (chi tiết ở Phụ lục A của báo cáo và slide 18).
+Mỗi thành viên phụ trách 25% khối lượng và đều trực tiếp lập trình (chi tiết ở Phụ lục A của báo cáo và slide 18).
 
 | Thành viên | MSHV | Lập trình | Thực nghiệm, báo cáo, slide | Đóng góp |
 |---|---|---|---|---|
@@ -219,7 +219,7 @@ Mỗi thành viên phụ trách khoảng 25% khối lượng và đều trực t
 | Trần Thanh Lâm | 20262440M | 6 hàm mất mát, vòng lặp huấn luyện, optimizer/scheduler, checkpoint và log; kiểm tra gradient, overfit trên tập nhỏ | RQ1 (so sánh 6 loss): đường cong học, bảng kết quả, precision–recall, độ ổn định; viết và trình bày hàm mất mát, quy trình huấn luyện | 25% |
 | Đỗ Tiến Dương | 20262449M | ResNet-34 U-Net (ImageNet và khởi tạo ngẫu nhiên), AttentionGate, Attention U-Net, trực quan hóa attention | RQ4 (ba cấu hình nâng cao so với U-Net cơ bản, tác dụng của tiền huấn luyện và attention); viết và trình bày mô hình nâng cao, hạn chế, hướng phát triển | 25% |
 
-Cả nhóm dùng chung dữ liệu, split, seed, hàm huấn luyện và độ đo; nhóm trưởng tích hợp các phần vào mã nguồn chung. Thời lượng thuyết trình chia đều khoảng 1/4 mỗi người. Kiểm tra chéo theo vòng: Luyện → Lâm → Dương → Lattana → Luyện (mỗi người kiểm tra phần của người tiếp theo). Mức 25% là tỷ trọng dự kiến khi phân công.
+Cả nhóm dùng chung dữ liệu, split, seed, hàm huấn luyện và độ đo; nhóm trưởng tích hợp các phần vào mã nguồn chung. Thời lượng thuyết trình chia đều khoảng 1/4 mỗi người. Kiểm tra chéo theo vòng: Luyện → Lâm → Dương → Lattana → Luyện (mỗi người kiểm tra phần của người tiếp theo). Mức đóng góp 25% mỗi người đã được cả nhóm thống nhất.
 
 ## 8. Khai báo sử dụng công cụ AI
 
